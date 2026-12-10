@@ -3,56 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>alleb — Balqist Naurah Salsabilah | Virtual Assistant &amp; Content Planner</title>
-  <meta name="description" content="alleb is the virtual assistant service of Balqist Naurah Salsabilah. I help small business owners stay active online and organized behind the scenes with content calendars, post scheduling, inbox support, and clear monthly reports." />
-  <meta name="keywords" content="Virtual Assistant, Social Media Virtual Assistant, Content Calendar Template, Small Business Support, Meta Business Suite, Monthly Reports, Freelance Designer, Balqist Naurah Salsabilah, alleb" />
+  <title>Balqist Naurah | Social Media Virtual Assistant (alleb)</title>
+  <meta name="description" content="Remote virtual assistant for small businesses: content calendars, Instagram scheduling, inbox replies and monthly reports. Reply within one business day." />
   <meta name="author" content="Balqist Naurah Salsabilah" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://allebsign-spec.github.io/allebsignva/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
 
   <!-- Open Graph / Social Sharing Metadata -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="alleb — Balqist Naurah Salsabilah | Virtual Assistant" />
-  <meta property="og:description" content="I help small business owners stay active online and organized behind the scenes—handling content calendars, post scheduling, inbox replies, and simple monthly reports." />
+  <meta property="og:title" content="Balqist Naurah | Social Media Virtual Assistant (alleb)" />
+  <meta property="og:description" content="Content planning, scheduling, inbox support, and monthly reports for small businesses." />
   <meta property="og:site_name" content="alleb" />
+  <meta property="og:url" content="https://allebsign-spec.github.io/allebsignva/" />
+  <meta property="og:image" content="https://allebsign-spec.github.io/allebsignva/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
 
   <!-- Twitter Card Metadata -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="alleb — Balqist Naurah Salsabilah | Virtual Assistant" />
-  <meta name="twitter:description" content="Simple, reliable virtual assistant support for social media planning, daily admin tasks, and clear monthly reports." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Balqist Naurah | Social Media Virtual Assistant (alleb)" />
+  <meta name="twitter:description" content="Content planning, scheduling, inbox support, and monthly reports for small businesses." />
+  <meta name="twitter:image" content="https://allebsign-spec.github.io/allebsignva/og-image.png" />
 
   <!-- Google Fonts: Fraunces (Serif) & DM Sans (Sans-Serif) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            paper: '#FAF8F5',
-            sand: '#F1EDE6',
-            sagetint: '#E4EDE8',
-            sage: '#3F6B5C',
-            ink: '#1C1B1A',
-            muted: '#6B6762',
-            line: '#E6E1DA',
-            clay: '#9A4F37'
-          },
-          fontFamily: {
-            serif: ['Fraunces', 'Georgia', 'serif'],
-            sans: ['"DM Sans"', 'system-ui', '-apple-system', 'sans-serif']
-          },
-          borderRadius: {
-            card: '12px'
-          }
-        }
-      }
-    };
-  </script>
+  <link rel="stylesheet" href="./style.css" />
 
   <!-- Structured Data (JSON-LD Schema.org for SEO) -->
   <script type="application/ld+json">
@@ -61,27 +40,28 @@
     "@graph": [
       {
         "@type": "Person",
-        "@id": "#balqist-naurah-salsabilah",
+        "@id": "https://allebsign-spec.github.io/allebsignva/#balqist-naurah-salsabilah",
         "name": "Balqist Naurah Salsabilah",
         "alternateName": "alleb",
         "jobTitle": "Virtual Assistant & Content Planner",
-        "email": "mailto:balqistnaurahs@gmail.com",
-        "telephone": "+62-822-2926-3860",
+        "email": "balqistnaurahs@gmail.com",
+        "url": "https://allebsign-spec.github.io/allebsignva/",
+        "image": "https://allebsign-spec.github.io/allebsignva/og-image.png",
         "alumniOf": {
           "@type": "CollegeOrUniversity",
           "name": "Universitas Negeri Surabaya"
         },
-        "sameAs": [
-          "https://www.linkedin.com/in/balqist-naurah-salsabilah",
-          "https://bit.ly/port-ss-bella"
-        ]
+        "sameAs": ["https://www.linkedin.com/in/balqist-naurah-salsabilah"]
       },
       {
         "@type": "ProfessionalService",
-        "@id": "#alleb-practice",
+        "@id": "https://allebsign-spec.github.io/allebsignva/#alleb-practice",
         "name": "alleb",
+        "url": "https://allebsign-spec.github.io/allebsignva/",
+        "image": "https://allebsign-spec.github.io/allebsignva/og-image.png",
+        "logo": "https://allebsign-spec.github.io/allebsignva/favicon.svg",
         "founder": {
-          "@id": "#balqist-naurah-salsabilah"
+          "@id": "https://allebsign-spec.github.io/allebsignva/#balqist-naurah-salsabilah"
         },
         "description": "Independent virtual assistant practice offering social media content planning, daily post scheduling, admin and spreadsheet organization, clean page layouts, and easy-to-read monthly reports for small businesses.",
         "areaServed": "Worldwide (Remote)",
@@ -100,6 +80,29 @@
   </script>
 
   <style>
+    .specimen-tab[aria-selected="true"],
+    .specimen-tab[aria-selected="true"]:hover {
+      background: #1C1B1A !important;
+      color: #FAF8F5 !important;
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible,
+    select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
+      outline: 2px solid #3F6B5C !important;
+      outline-offset: 3px;
+    }
+
+    .skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 100; }
+    .skip-link:focus { top: 1rem; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
     /* Base matte paper & crisp ink tokens — strictly zero drop shadows or gradients */
     body {
       background-color: #FAF8F5;
@@ -150,6 +153,7 @@
   </style>
 </head>
 <body class="bg-paper text-ink min-h-screen flex flex-col">
+  <a class="skip-link rounded-lg bg-ink text-paper px-4 py-2" href="#top">Skip to main content</a>
 
   <!-- Minimalist Sticky Top Navigation -->
   <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-sm border-b border-line">
@@ -395,12 +399,7 @@
 
         <!-- TAB PANEL 1: CONTENT PLAN TEMPLATE -->
         <div id="panel-content" role="tabpanel" aria-labelledby="tab-content" class="specimen-panel rounded-card border border-line bg-paper p-5 sm:p-8">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-line">
-            <div>
-              <span class="text-xs font-medium text-sage">Example 01 · Weekly Schedule</span>
-              <h3 class="font-serif text-xl sm:text-2xl text-ink font-normal mt-0.5">Weekly Content Plan</h3>
-            </div>
-
+          <div class="pb-6 border-b border-line">
             <!-- Category Filter + Monthly Report Toggle -->
             <div class="flex flex-wrap items-center gap-2">
               <div class="inline-flex rounded-full border border-line p-1 bg-paper text-xs">
@@ -447,7 +446,7 @@
           <div class="mt-6 overflow-x-auto">
             <table class="w-full text-left border-collapse min-w-[680px]">
               <thead>
-                <tr class="border-b border-line text-[11px] uppercase tracking-wider text-muted">
+                <tr class="border-b border-line text-xs uppercase tracking-wider text-muted">
                   <th class="py-3 pr-4 font-medium">Day &amp; Time</th>
                   <th class="py-3 px-4 font-medium">Post Topic</th>
                   <th class="py-3 px-4 font-medium">Format</th>
@@ -456,7 +455,10 @@
                 </tr>
               </thead>
               <tbody id="contentPlanBody" class="divide-y divide-line text-sm">
-                <!-- Rows populated via clean JS for filtering & modal inspection -->
+                <tr><td class="py-3.5 pr-4">Mon · 09:00</td><td class="py-3.5 px-4">Helpful Tips</td><td class="py-3.5 px-4">How-To Carousel</td><td class="py-3.5 px-4">Example: “3 simple ways to [solve common client problem] this week.”</td><td class="py-3.5 pl-4 text-right">Scheduled</td></tr>
+                <tr><td class="py-3.5 pr-4">Wed · 11:30</td><td class="py-3.5 px-4">Behind the Scenes</td><td class="py-3.5 px-4">Short Video / Reel</td><td class="py-3.5 px-4">Example: “A quick look at how we prepare [product/service] each day.”</td><td class="py-3.5 pl-4 text-right">Drafted</td></tr>
+                <tr><td class="py-3.5 pr-4">Fri · 10:00</td><td class="py-3.5 px-4">Client Trust</td><td class="py-3.5 px-4">Single Post · FAQ</td><td class="py-3.5 px-4">Example: “Common questions about working with [Your Brand].”</td><td class="py-3.5 pl-4 text-right">Queued</td></tr>
+                <tr><td class="py-3.5 pr-4">Sat · 09:30</td><td class="py-3.5 px-4">Helpful Tips</td><td class="py-3.5 px-4">Monthly Recap Story</td><td class="py-3.5 px-4">Example: “This month’s highlights + a quick poll for next month.”</td><td class="py-3.5 pl-4 text-right">Published</td></tr>
               </tbody>
             </table>
           </div>
@@ -488,7 +490,7 @@
             <div class="rounded-card border border-line bg-paper p-5">
               <div class="flex items-center justify-between mb-4">
                 <span class="text-xs font-medium text-ink">A. Clean Dashboard Layout</span>
-                <span class="text-[11px] text-muted">Easy to Scan</span>
+                <span class="text-xs text-muted">Easy to Scan</span>
               </div>
               <!-- Minimalist Schematic Wireframe SVG -->
               <div class="rounded-card border border-line bg-sand/50 p-4">
@@ -538,7 +540,7 @@
             <div class="rounded-card border border-line bg-paper p-5">
               <div class="flex items-center justify-between mb-4">
                 <span class="text-xs font-medium text-ink">B. Instagram Carousel Example</span>
-                <span class="text-[11px] text-muted">4:5 Portrait Size</span>
+                <span class="text-xs text-muted">4:5 Portrait Size</span>
               </div>
               <div class="rounded-card border border-line bg-sand/50 p-4">
                 <div class="grid grid-cols-3 gap-2.5">
@@ -805,6 +807,7 @@
               <div class="pt-2 border-t border-line">
                 <span class="text-xs text-muted block">Phone / WhatsApp</span>
                 <a href="tel:+6282229263860" class="font-medium text-ink hover:text-sage transition-colors">+62 822-2926-3860</a>
+                <a href="https://wa.me/6282229263860" target="_blank" rel="noopener noreferrer" class="block mt-2 text-xs font-medium text-sage hover:underline">Message me on WhatsApp &nearr;</a>
               </div>
               <div class="pt-2 border-t border-line flex flex-wrap gap-4">
                 <a href="https://www.linkedin.com/in/balqist-naurah-salsabilah" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-sage hover:underline">LinkedIn Profile &nearr;</a>
@@ -813,13 +816,13 @@
             </div>
           </div>
 
-          <!-- Right Column: Live Cloud Inquiry Form Card -->
+          <!-- Right Column: Email Draft Form -->
           <div class="lg:col-span-7 rounded-card border border-line bg-paper p-6 sm:p-8">
             <div class="flex items-center justify-between gap-3 mb-1">
               <h3 class="font-serif text-xl text-ink font-normal">Send a Message</h3>
-              <span id="backendStatusBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-sagetint/70 border border-line text-[11px] text-sage font-medium">
+              <span id="backendStatusBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-sagetint/70 border border-line text-xs text-sage font-medium">
                 <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
-                <span>Inbox Ready</span>
+                <span>Email App Ready</span>
               </span>
             </div>
             <p class="text-xs text-muted mb-6">Fill out the form to prepare an email. Your email app will open so you can review and send it.</p>
@@ -849,12 +852,18 @@
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label for="senderName" class="block text-xs font-medium text-ink mb-1.5">Your Name <span class="text-clay">*</span></label>
-                  <input id="senderName" name="name" type="text" required placeholder="e.g., Maya Lin" class="w-full px-3.5 py-2.5 rounded-lg border border-line bg-paper text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-sage" />
+                  <input id="senderName" name="name" type="text" autocomplete="name" required placeholder="e.g., Maya Lin" class="w-full px-3.5 py-2.5 rounded-lg border border-line bg-paper text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-sage" />
                 </div>
                 <div>
                   <label for="senderEmail" class="block text-xs font-medium text-ink mb-1.5">Email Address <span class="text-clay">*</span></label>
-                  <input id="senderEmail" name="email" type="email" required placeholder="maya@yourbusiness.com" class="w-full px-3.5 py-2.5 rounded-lg border border-line bg-paper text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-sage" />
+                  <input id="senderEmail" name="email" type="email" autocomplete="email" required placeholder="maya@yourbusiness.com" class="w-full px-3.5 py-2.5 rounded-lg border border-line bg-paper text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-sage" />
                 </div>
+              </div>
+
+              <div id="phoneField" class="hidden">
+                <label for="senderPhone" class="block text-xs font-medium text-ink mb-1.5">Your phone or WhatsApp number <span class="text-clay">*</span></label>
+                <input id="senderPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g., +62 812 3456 7890" class="w-full px-3.5 py-2.5 rounded-lg border border-line bg-paper text-sm text-ink placeholder:text-muted/60 focus:border-sage" />
+                <p class="text-xs text-muted mt-1">Needed only if you prefer a WhatsApp reply or a call.</p>
               </div>
 
               <!-- Business Name & Preferred Follow-up -->
@@ -877,18 +886,19 @@
               <div>
                 <div class="flex items-center justify-between mb-1.5">
                   <label for="draftMessage" class="text-xs font-medium text-ink">Tell me a bit about what is taking up your time <span class="text-clay">*</span></label>
-                  <button type="button" id="fillSamplePromptBtn" class="text-[11px] text-sage hover:underline">Use example text</button>
+                  <button type="button" id="fillSamplePromptBtn" class="text-xs text-sage hover:underline">Use example text</button>
                 </div>
                 <textarea id="draftMessage" name="message" rows="4" required placeholder="Share what you would like help with—for example, planning weekly Instagram posts, organizing spreadsheets, or preparing monthly reports..." class="w-full p-3.5 rounded-card border border-line bg-sand/30 text-sm text-ink leading-relaxed placeholder:text-muted/60 focus:outline-none focus:border-sage"></textarea>
               </div>
 
               <!-- Inline Validation / Error Banner -->
-              <div id="formErrorBanner" role="alert" class="hidden rounded-lg border border-clay/40 bg-clay/10 px-4 py-3 text-xs text-clay"></div>
+              <div id="formErrorBanner" role="alert" aria-live="assertive" class="hidden rounded-lg border border-clay/40 bg-clay/10 px-4 py-3 text-sm text-clay"></div>
+              <div id="formStatusBanner" role="status" aria-live="polite" class="hidden rounded-lg border border-sage/40 bg-sagetint/55 px-4 py-3 text-sm text-ink"></div>
 
               <!-- Submit & Secondary Actions -->
               <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
                 <button type="submit" id="submitInquiryBtn" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-ink text-paper text-sm font-medium border border-ink hover:bg-sage hover:border-sage transition-colors disabled:opacity-60">
-                  <span id="submitBtnText">Send Message</span>
+                  <span id="submitBtnText">Open Email Draft</span>
                   <span aria-hidden="true">&rarr;</span>
                 </button>
                 <a id="sendEmailLink" href="mailto:balqistnaurahs@gmail.com" class="inline-flex items-center justify-center px-5 py-3 rounded-full bg-paper text-ink text-sm font-medium border border-line hover:border-ink transition-colors">
@@ -897,30 +907,6 @@
               </div>
             </form>
 
-            <!-- Live Submission Confirmation Card (Shown after Firestore save) -->
-            <div id="submissionConfirmation" class="hidden mt-6 rounded-card border border-sage/50 bg-sagetint/55 p-5 sm:p-6 space-y-4">
-              <div class="flex items-start justify-between gap-4">
-                <div>
-                  <span class="inline-flex items-center gap-1.5 text-xs font-medium text-sage">
-                    <span class="w-2 h-2 rounded-full bg-sage"></span>
-                    Message Sent
-                  </span>
-                  <h4 class="font-serif text-xl text-ink mt-1">Thank you—I have received your note.</h4>
-                </div>
-                <span id="confirmationRefId" class="px-2.5 py-1 rounded-md bg-paper border border-line font-mono text-[11px] text-ink">REF-0000</span>
-              </div>
-              <p id="confirmationSummaryText" class="text-xs sm:text-sm text-muted leading-relaxed">
-                I will read through your details and reply within 1 business day. You can also click below if you want to send a copy from your own email app.
-              </p>
-              <div class="flex flex-wrap items-center gap-3 pt-1">
-                <a id="confirmMailtoBtn" href="mailto:balqistnaurahs@gmail.com" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-ink text-paper text-xs font-medium hover:bg-sage transition-colors">
-                  Open in Email App &nearr;
-                </a>
-                <button type="button" id="sendAnotherInquiryBtn" class="inline-flex items-center justify-center px-4 py-2.5 rounded-full bg-paper text-ink text-xs font-medium border border-line hover:border-ink transition-colors">
-                  Send Another Message
-                </button>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -928,7 +914,7 @@
 
   </main>
 
-  <!-- MINIMALIST FOOTER: Lowercase "alleb" + Circular Completion Dot + Subtle Owner Inbox Trigger -->
+  <!-- MINIMALIST FOOTER: Lowercase "alleb" + Circular Completion Dot -->
   <footer class="border-t border-line bg-paper py-12">
     <div class="max-w-5xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
       <div>
@@ -950,10 +936,6 @@
           <a href="#background" class="hover:text-ink transition-colors">My Background</a>
           <a href="https://www.linkedin.com/in/balqist-naurah-salsabilah" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">LinkedIn</a>
           <a href="https://bit.ly/port-ss-bella" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">Portfolio</a>
-          <button type="button" id="openOwnerInboxBtn" class="inline-flex items-center gap-1.5 text-muted hover:text-ink transition-colors font-medium">
-            <span class="w-1.5 h-1.5 rounded-full bg-clay"></span>
-            <span>Owner Inbox</span>
-          </button>
         </div>
         <p>&copy; 2026 alleb · Balqist Naurah Salsabilah.</p>
       </div>
@@ -965,7 +947,7 @@
     <div class="w-full max-w-lg rounded-card border border-line bg-paper p-6 sm:p-7">
       <div class="flex items-start justify-between gap-4 pb-4 border-b border-line">
         <div>
-          <span id="modalPillarBadge" class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-sagetint text-sage mb-1.5">Helpful Tips</span>
+          <span id="modalPillarBadge" class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-sagetint text-sage mb-1.5">Helpful Tips</span>
           <h3 id="modalTitle" class="font-serif text-xl text-ink font-normal">Post Details</h3>
         </div>
         <button type="button" id="closeModalBtn" aria-label="Close modal" class="p-2 rounded-full border border-line text-muted hover:text-ink hover:border-ink transition-colors">
@@ -1007,1097 +989,7 @@
     </div>
   </div>
 
-  <!-- PRIVATE OWNER INBOX & EMAIL / GOOGLE FORMS CONNECTOR MODAL -->
-  <div id="ownerInboxModal" role="dialog" aria-modal="true" aria-labelledby="ownerInboxTitle" class="hidden fixed inset-0 z-50 bg-ink/40 backdrop-blur-[2px] flex items-center justify-center p-3 sm:p-6">
-    <div class="w-full max-w-4xl max-h-[90vh] flex flex-col rounded-card border border-line bg-paper overflow-hidden">
-      <!-- Modal Header -->
-      <div class="px-5 sm:px-7 py-4 border-b border-line bg-sand/40 flex items-center justify-between gap-4">
-        <div class="flex items-center gap-3">
-          <span class="font-serif text-lg font-semibold text-ink">alleb</span>
-          <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
-          <h3 id="ownerInboxTitle" class="text-sm font-medium text-ink">Private Owner Inbox &amp; Forwarding</h3>
-        </div>
-        <div class="flex items-center gap-2">
-          <span id="ownerAuthStatusPill" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-paper border border-line text-[11px] text-muted">
-            Checking session...
-          </span>
-          <button type="button" id="closeOwnerInboxBtn" aria-label="Close Owner Inbox" class="p-2 rounded-full border border-line bg-paper text-muted hover:text-ink hover:border-ink transition-colors">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-              <line x1="6" y1="6" x2="18" y2="18" />
-              <line x1="6" y1="18" x2="18" y2="6" />
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- Auth Gate Banner (Google Sign-In for balqistnaurahs@gmail.com or Preview Access) -->
-      <div id="ownerAuthGate" class="p-6 sm:p-10 text-center space-y-5 overflow-y-auto">
-        <div class="w-11 h-11 rounded-card bg-sagetint border border-line mx-auto flex items-center justify-center text-sage">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-          </svg>
-        </div>
-        <div class="max-w-md mx-auto space-y-2">
-          <p class="text-xs uppercase tracking-[0.14em] text-clay font-medium">Owner Verification</p>
-          <h4 class="font-serif text-2xl text-ink font-normal">Sign in to manage client inquiries</h4>
-          <p class="text-xs sm:text-sm text-muted leading-relaxed">
-            Sign in with Google (<strong class="text-ink font-medium">balqistnaurahs@gmail.com</strong>) to view live client submissions, update reply statuses, export to CSV, or configure Gmail / Google Forms forwarding.
-          </p>
-        </div>
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
-          <button type="button" id="ownerGoogleSignInBtn" class="inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-full bg-ink text-paper text-xs sm:text-sm font-medium hover:bg-sage transition-colors">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81Z" />
-            </svg>
-            <span>Sign in with Google</span>
-          </button>
-          <button type="button" id="ownerPreviewUnlockBtn" class="inline-flex items-center justify-center px-5 py-3 rounded-full bg-paper text-ink text-xs sm:text-sm font-medium border border-line hover:border-ink transition-colors">
-            Open Owner Preview Mode
-          </button>
-        </div>
-        <p id="ownerAuthError" class="hidden text-xs text-clay max-w-md mx-auto"></p>
-      </div>
-
-      <!-- Authenticated Owner Workspace -->
-      <div id="ownerWorkspace" class="hidden flex-1 flex flex-col overflow-hidden">
-        <!-- Workspace Sub-Navigation & Actions -->
-        <div class="px-5 sm:px-7 py-3 border-b border-line bg-paper flex flex-wrap items-center justify-between gap-3">
-          <div class="inline-flex rounded-lg border border-line p-1 bg-sand/40 text-xs">
-            <button type="button" id="ownerTabInquiries" class="owner-subtab px-3.5 py-1.5 rounded-md bg-ink text-paper font-medium transition-colors">
-              Live Inquiries (<span id="inquiryCountBadge">0</span>)
-            </button>
-            <button type="button" id="ownerTabForwarding" class="owner-subtab px-3.5 py-1.5 rounded-md text-muted hover:text-ink transition-colors">
-              Email &amp; Google Forms Setup
-            </button>
-          </div>
-
-          <div class="flex items-center gap-2">
-            <button type="button" id="exportCsvBtn" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-line bg-paper text-xs font-medium text-ink hover:border-ink transition-colors">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                <polyline points="7 10 12 15 17 10" />
-                <line x1="12" y1="15" x2="12" y2="3" />
-              </svg>
-              <span>Export CSV for Google Sheets</span>
-            </button>
-            <button type="button" id="ownerSignOutBtn" class="px-3 py-1.5 rounded-full text-xs text-muted hover:text-ink transition-colors">
-              Lock
-            </button>
-          </div>
-        </div>
-
-        <!-- PANEL A: LIVE FIRESTORE INQUIRIES LIST -->
-        <div id="ownerPanelInquiries" class="flex-1 overflow-y-auto p-5 sm:p-7 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-muted pb-2">
-            <span>All public form submissions appear here in real time.</span>
-            <div class="flex items-center gap-1.5">
-              <button type="button" data-status-filter="all" class="status-filter-btn px-2.5 py-1 rounded-full bg-sagetint text-ink font-medium">All</button>
-              <button type="button" data-status-filter="new" class="status-filter-btn px-2.5 py-1 rounded-full text-muted hover:text-ink">New</button>
-              <button type="button" data-status-filter="replied" class="status-filter-btn px-2.5 py-1 rounded-full text-muted hover:text-ink">Replied</button>
-              <button type="button" data-status-filter="archived" class="status-filter-btn px-2.5 py-1 rounded-full text-muted hover:text-ink">Archived</button>
-            </div>
-          </div>
-
-          <div id="inquiriesListContainer" class="space-y-3">
-            <!-- Live Firestore inquiry cards injected here -->
-          </div>
-        </div>
-
-        <!-- PANEL B: EMAIL & GOOGLE FORMS / APPS SCRIPT CONNECTOR -->
-        <div id="ownerPanelForwarding" class="hidden flex-1 overflow-y-auto p-5 sm:p-7 space-y-6">
-          <div class="rounded-card border border-line bg-sand/35 p-5 space-y-2">
-            <span class="text-xs uppercase tracking-wider text-sage font-medium">Dual-Delivery Automation</span>
-            <h4 class="font-serif text-lg text-ink">Forward every submission to Gmail &amp; Google Sheets</h4>
-            <p class="text-xs sm:text-sm text-muted leading-relaxed">
-              Every inquiry is already saved permanently in your cloud database above. To <strong>also</strong> receive an instant email in <strong class="text-ink">balqistnaurahs@gmail.com</strong> and log a row in Google Sheets, connect either a Google Apps Script Web App URL or a Google Forms <code class="text-xs bg-paper px-1.5 py-0.5 rounded border border-line">formResponse</code> endpoint below.
-            </p>
-          </div>
-
-          <!-- Configuration Form (Saved in Firestore settings doc) -->
-          <form id="forwardingConfigForm" class="space-y-5">
-            <div>
-              <label class="block text-xs font-medium text-ink mb-2">Connector Mode</label>
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
-                <label class="flex items-center gap-2 p-3 rounded-lg border border-line bg-paper cursor-pointer">
-                  <input type="radio" name="connectorMode" value="none" checked class="accent-[#3F6B5C]" />
-                  <span>Cloud Inbox Only</span>
-                </label>
-                <label class="flex items-center gap-2 p-3 rounded-lg border border-line bg-paper cursor-pointer">
-                  <input type="radio" name="connectorMode" value="apps_script" class="accent-[#3F6B5C]" />
-                  <span>Google Apps Script (Gmail + Sheet)</span>
-                </label>
-                <label class="flex items-center gap-2 p-3 rounded-lg border border-line bg-paper cursor-pointer">
-                  <input type="radio" name="connectorMode" value="google_forms" class="accent-[#3F6B5C]" />
-                  <span>Google Forms Endpoint</span>
-                </label>
-              </div>
-            </div>
-
-            <!-- Option 1: Google Apps Script / Webhook URL -->
-            <div id="appsScriptFields" class="space-y-3 rounded-card border border-line p-4 bg-paper">
-              <div>
-                <label for="webhookEndpointUrl" class="block text-xs font-medium text-ink mb-1">Google Apps Script Web App URL (or Formspree URL)</label>
-                <input id="webhookEndpointUrl" type="url" placeholder="https://script.google.com/macros/s/AKfycb.../exec" class="w-full px-3.5 py-2 rounded-lg border border-line bg-paper text-xs sm:text-sm text-ink focus:outline-none focus:border-sage" />
-              </div>
-
-              <!-- Copy-Pasteable 10-line Google Apps Script -->
-              <div class="pt-2">
-                <div class="flex items-center justify-between mb-1.5">
-                  <span class="text-[11px] font-medium text-muted">10-Line Google Apps Script (Sends Gmail + Appends to Google Sheet)</span>
-                  <button type="button" id="copyAppsScriptBtn" class="text-[11px] text-sage font-medium hover:underline">Copy Script</button>
-                </div>
-                <pre id="appsScriptSnippet" class="p-3 rounded-lg bg-sand/60 border border-line text-[11px] font-mono text-ink overflow-x-auto leading-relaxed">function doPost(e) {
-  var data = JSON.parse(e.postData.contents);
-  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
-  sheet.appendRow([new Date(), data.name, data.email, data.business, data.service, data.followup, data.message]);
-  MailApp.sendEmail("balqistnaurahs@gmail.com", "New alleb Inquiry: " + data.name,
-    "Service: " + data.service + "\nBusiness: " + data.business + "\nEmail: " + data.email + "\nFollow-up: " + data.followup + "\n\nMessage:\n" + data.message);
-  return ContentService.createTextOutput(JSON.stringify({status: "ok"})).setMimeType(ContentService.MimeType.JSON);
-}</pre>
-              </div>
-            </div>
-
-            <!-- Option 2: Google Forms formResponse URL + Entry IDs -->
-            <div id="googleFormsFields" class="hidden space-y-3 rounded-card border border-line p-4 bg-paper">
-              <div>
-                <label for="googleFormActionUrl" class="block text-xs font-medium text-ink mb-1">Google Form <code class="text-[11px]">formResponse</code> URL</label>
-                <input id="googleFormActionUrl" type="url" placeholder="https://docs.google.com/forms/d/e/1FAIpQLSd.../formResponse" class="w-full px-3.5 py-2 rounded-lg border border-line bg-paper text-xs sm:text-sm text-ink focus:outline-none focus:border-sage" />
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-                <div>
-                  <label for="entryNameId" class="block text-muted mb-1">Name Entry ID</label>
-                  <input id="entryNameId" type="text" placeholder="entry.123456789" class="w-full px-3 py-2 rounded-lg border border-line bg-paper text-ink" />
-                </div>
-                <div>
-                  <label for="entryEmailId" class="block text-muted mb-1">Email Entry ID</label>
-                  <input id="entryEmailId" type="text" placeholder="entry.234567890" class="w-full px-3 py-2 rounded-lg border border-line bg-paper text-ink" />
-                </div>
-                <div>
-                  <label for="entryBusinessId" class="block text-muted mb-1">Business Entry ID</label>
-                  <input id="entryBusinessId" type="text" placeholder="entry.345678901" class="w-full px-3 py-2 rounded-lg border border-line bg-paper text-ink" />
-                </div>
-                <div>
-                  <label for="entryServiceId" class="block text-muted mb-1">Service Entry ID</label>
-                  <input id="entryServiceId" type="text" placeholder="entry.456789012" class="w-full px-3 py-2 rounded-lg border border-line bg-paper text-ink" />
-                </div>
-                <div>
-                  <label for="entryFollowupId" class="block text-muted mb-1">Follow-up Entry ID</label>
-                  <input id="entryFollowupId" type="text" placeholder="entry.567890123" class="w-full px-3 py-2 rounded-lg border border-line bg-paper text-ink" />
-                </div>
-                <div>
-                  <label for="entryMessageId" class="block text-muted mb-1">Message Entry ID</label>
-                  <input id="entryMessageId" type="text" placeholder="entry.678901234" class="w-full px-3 py-2 rounded-lg border border-line bg-paper text-ink" />
-                </div>
-              </div>
-            </div>
-
-            <div class="flex items-center justify-between gap-3">
-              <span id="forwardingSaveStatus" class="text-xs text-sage font-medium"></span>
-              <button type="submit" class="px-5 py-2.5 rounded-full bg-ink text-paper text-xs font-medium hover:bg-sage transition-colors">
-                Save Forwarding Settings
-              </button>
-            </div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Firebase SDK Module & Full Application Logic -->
-  <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-    import {
-      getAuth,
-      signInAnonymously,
-      signInWithCustomToken,
-      GoogleAuthProvider,
-      signInWithPopup,
-      signOut,
-      onAuthStateChanged
-    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-    import {
-      getFirestore,
-      collection,
-      addDoc,
-      doc,
-      getDoc,
-      setDoc,
-      updateDoc,
-      deleteDoc,
-      onSnapshot,
-      serverTimestamp
-    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-
-    // =========================================================================
-    // 1. FIREBASE INITIALIZATION & STRICT PATH CONFIGURATION
-    // =========================================================================
-    const OWNER_EMAIL = "balqistnaurahs@gmail.com";
-    const appId = typeof __app_id !== "undefined" ? __app_id : "default-app-id";
-    let firebaseConfig = null;
-    try {
-      firebaseConfig = typeof __firebase_config !== "undefined" ? JSON.parse(__firebase_config) : null;
-    } catch (err) {
-      console.error("Invalid Firebase config:", err);
-    }
-
-    let app = null;
-    let auth = null;
-    let db = null;
-    let currentUser = null;
-    let isOwnerUnlocked = false;
-    let unsubscribeInquiries = null;
-    let allInquiries = [];
-    let activeStatusFilter = "all";
-
-    // Forwarding configuration state (loaded from Firestore public config doc)
-    let forwardingConfig = {
-      connectorMode: "none",
-      webhookEndpointUrl: "",
-      googleFormActionUrl: "",
-      entryNameId: "",
-      entryEmailId: "",
-      entryBusinessId: "",
-      entryServiceId: "",
-      entryFollowupId: "",
-      entryMessageId: ""
-    };
-
-    // Strict Artifact Paths (Rule 1)
-    const getInquiriesCollection = () => collection(db, "artifacts", appId, "public", "data", "inquiries");
-    const getInquiryDocRef = (id) => doc(db, "artifacts", appId, "public", "data", "inquiries", id);
-    const getForwardingConfigDocRef = () => doc(db, "artifacts", appId, "public", "data", "site_settings", "forwarding");
-
-    async function initFirebaseBackend() {
-      if (!firebaseConfig) {
-        updateBackendBadge("Email App Ready", false);
-        document.getElementById("submitBtnText").textContent = "Open Email Draft";
-        document.getElementById("openOwnerInboxBtn").classList.add("hidden");
-        return;
-      }
-
-      try {
-        app = initializeApp(firebaseConfig);
-        auth = getAuth(app);
-        db = getFirestore(app);
-
-        // Rule 3: Authenticate FIRST before any Firestore operations
-        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
-          await signInWithCustomToken(auth, __initial_auth_token);
-        } else {
-          await signInAnonymously(auth);
-        }
-
-        onAuthStateChanged(auth, async (user) => {
-          currentUser = user;
-          if (user) {
-            updateBackendBadge("Cloud Inbox Active", true);
-            await loadForwardingConfig();
-
-            // Automatically unlock Owner Inbox if signed in with Balqist's Google account
-            if (user.email && user.email.toLowerCase() === OWNER_EMAIL) {
-              unlockOwnerWorkspace(`Signed in as ${user.email}`);
-            }
-          }
-        });
-      } catch (err) {
-        console.error("Firebase initialization error:", err);
-        updateBackendBadge("Email Fallback Ready", false);
-      }
-    }
-
-    function updateBackendBadge(label, isConnected) {
-      const badge = document.getElementById("backendStatusBadge");
-      if (!badge) return;
-      badge.innerHTML = `
-        <span class="w-1.5 h-1.5 rounded-full ${isConnected ? "bg-sage" : "bg-clay"}"></span>
-        <span>${label}</span>
-      `;
-    }
-
-    async function loadForwardingConfig() {
-      if (!db || !currentUser) return;
-      try {
-        const snap = await getDoc(getForwardingConfigDocRef());
-        if (snap.exists()) {
-          forwardingConfig = { ...forwardingConfig, ...snap.data() };
-          populateForwardingForm();
-        }
-      } catch (err) {
-        console.warn("Could not load forwarding config:", err);
-      }
-    }
-
-    // =========================================================================
-    // 2. STATIC EDITORIAL SPECIMENS & CLIPBOARD HELPERS
-    // =========================================================================
-    const contentPlanRows = [
-      {
-        day: "Mon · 09:00",
-        pillar: "Helpful Tips",
-        format: "How-To Carousel",
-        hook: "Example: “3 simple ways to [solve common client problem] this week.”",
-        status: "Scheduled",
-        caption: "Slide 1 asks a question your customers often have, Slides 2–4 share three easy tips, and Slide 5 reminds readers to save the post for later.",
-        objective: "Goal: Help followers learn something useful and encourage post saves."
-      },
-      {
-        day: "Wed · 11:30",
-        pillar: "Behind the Scenes",
-        format: "Short Video / Reel",
-        hook: "Example: “A quick look at how we prepare [product/service] each day.”",
-        status: "Drafted",
-        caption: "A short 15-second clip showing your daily work routine or workspace, paired with simple on-screen text and a friendly caption.",
-        objective: "Goal: Build trust by showing the real care behind your everyday work."
-      },
-      {
-        day: "Fri · 10:00",
-        pillar: "Client Trust",
-        format: "Single Post · FAQ",
-        hook: "Example: “Common questions about working with [Your Brand].”",
-        status: "Queued",
-        caption: "A clean single graphic answering top customer questions about timelines, pricing, or how to get started—ending with an invitation to send a message.",
-        objective: "Goal: Answer repeated DM questions clearly and help new clients take the next step."
-      },
-      {
-        day: "Sat · 09:30",
-        pillar: "Helpful Tips",
-        format: "Monthly Recap Story",
-        hook: "Example: “This month’s highlights + a quick poll for next month.”",
-        status: "Published",
-        caption: "Two short Story slides sharing what we worked on this month, plus a simple poll sticker asking followers what topic they want to see next.",
-        objective: "Goal: Keep followers engaged and gather ideas for next month’s content calendar."
-      }
-    ];
-
-    function copyTextToClipboard(text, onSuccess) {
-      const fallbackCopy = () => {
-        const textarea = document.createElement("textarea");
-        textarea.value = text;
-        textarea.setAttribute("readonly", "");
-        textarea.style.position = "fixed";
-        textarea.style.opacity = "0";
-        document.body.appendChild(textarea);
-        textarea.select();
-        try {
-          document.execCommand("copy");
-          if (onSuccess) onSuccess();
-        } catch (err) {
-          console.error("Fallback copy failed:", err);
-        }
-        document.body.removeChild(textarea);
-      };
-
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(() => {
-          if (onSuccess) onSuccess();
-        }).catch(fallbackCopy);
-      } else {
-        fallbackCopy();
-      }
-    }
-
-    function escapeHtml(str) {
-      if (!str) return "";
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#39;");
-    }
-
-    function buildMailtoUrl(payload) {
-      const subject = encodeURIComponent(
-        `Virtual Assistant Inquiry${payload.service ? ` — ${payload.service}` : ""}${payload.name ? ` (${payload.name})` : ""}`
-      );
-      const bodyLines = [
-        `Hi Balqist,`,
-        ``,
-        payload.message || "I would love to learn more about working together.",
-        ``,
-        `---`,
-        `Name: ${payload.name || "-"}`,
-        `Email: ${payload.email || "-"}`,
-        `Business: ${payload.business || "-"}`,
-        `Support Needed: ${payload.service || "-"}`,
-        `Preferred Reply: ${payload.followup || "-"}`
-      ];
-      return `mailto:${OWNER_EMAIL}?subject=${subject}&body=${encodeURIComponent(bodyLines.join("\n"))}`;
-    }
-
-    async function forwardSubmissionToExternal(data) {
-      try {
-        if (forwardingConfig.connectorMode === "apps_script" && forwardingConfig.webhookEndpointUrl) {
-          await fetch(forwardingConfig.webhookEndpointUrl, {
-            method: "POST",
-            mode: "no-cors",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(data)
-          });
-        } else if (forwardingConfig.connectorMode === "google_forms" && forwardingConfig.googleFormActionUrl) {
-          const formParams = new URLSearchParams();
-          if (forwardingConfig.entryNameId) formParams.append(forwardingConfig.entryNameId, data.name || "");
-          if (forwardingConfig.entryEmailId) formParams.append(forwardingConfig.entryEmailId, data.email || "");
-          if (forwardingConfig.entryBusinessId) formParams.append(forwardingConfig.entryBusinessId, data.business || "");
-          if (forwardingConfig.entryServiceId) formParams.append(forwardingConfig.entryServiceId, data.service || "");
-          if (forwardingConfig.entryFollowupId) formParams.append(forwardingConfig.entryFollowupId, data.followup || "");
-          if (forwardingConfig.entryMessageId) formParams.append(forwardingConfig.entryMessageId, data.message || "");
-
-          await fetch(forwardingConfig.googleFormActionUrl, {
-            method: "POST",
-            mode: "no-cors",
-            headers: { "Content-Type": "application/x-www-form-urlencoded" },
-            body: formParams.toString()
-          });
-        }
-      } catch (err) {
-        console.warn("External forwarding skipped or blocked:", err);
-      }
-    }
-
-    function toggleConnectorFieldVisibility(mode) {
-      const appsScriptFields = document.getElementById("appsScriptFields");
-      const googleFormsFields = document.getElementById("googleFormsFields");
-      if (!appsScriptFields || !googleFormsFields) return;
-
-      if (mode === "google_forms") {
-        appsScriptFields.classList.add("hidden");
-        googleFormsFields.classList.remove("hidden");
-      } else {
-        googleFormsFields.classList.add("hidden");
-        appsScriptFields.classList.remove("hidden");
-      }
-    }
-
-    function populateForwardingForm() {
-      const radio = document.querySelector(`input[name="connectorMode"][value="${forwardingConfig.connectorMode || "none"}"]`);
-      if (radio) radio.checked = true;
-      toggleConnectorFieldVisibility(forwardingConfig.connectorMode || "none");
-
-      const fields = [
-        "webhookEndpointUrl",
-        "googleFormActionUrl",
-        "entryNameId",
-        "entryEmailId",
-        "entryBusinessId",
-        "entryServiceId",
-        "entryFollowupId",
-        "entryMessageId"
-      ];
-      fields.forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.value = forwardingConfig[id] || "";
-      });
-    }
-
-    // =========================================================================
-    // 3. OWNER INBOX REAL-TIME LISTENER & RENDERING
-    // =========================================================================
-    function unlockOwnerWorkspace(statusLabel) {
-      isOwnerUnlocked = true;
-      const authGate = document.getElementById("ownerAuthGate");
-      const workspace = document.getElementById("ownerWorkspace");
-      const statusPill = document.getElementById("ownerAuthStatusPill");
-
-      if (authGate) authGate.classList.add("hidden");
-      if (workspace) workspace.classList.remove("hidden");
-      if (statusPill) statusPill.textContent = statusLabel || "Unlocked";
-
-      if (db && currentUser && !unsubscribeInquiries) {
-        unsubscribeInquiries = onSnapshot(
-          getInquiriesCollection(),
-          (snapshot) => {
-            allInquiries = snapshot.docs
-              .map((docSnap) => ({ id: docSnap.id, ...docSnap.data() }))
-              .sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
-            renderOwnerInquiries();
-          },
-          (err) => {
-            console.error("Inquiries snapshot error:", err);
-          }
-        );
-      } else {
-        renderOwnerInquiries();
-      }
-    }
-
-    function lockOwnerWorkspace() {
-      isOwnerUnlocked = false;
-      if (unsubscribeInquiries) {
-        unsubscribeInquiries();
-        unsubscribeInquiries = null;
-      }
-      const authGate = document.getElementById("ownerAuthGate");
-      const workspace = document.getElementById("ownerWorkspace");
-      const statusPill = document.getElementById("ownerAuthStatusPill");
-
-      if (workspace) workspace.classList.add("hidden");
-      if (authGate) authGate.classList.remove("hidden");
-      if (statusPill) statusPill.textContent = "Locked";
-    }
-
-    function renderOwnerInquiries() {
-      const container = document.getElementById("inquiriesListContainer");
-      const countBadge = document.getElementById("inquiryCountBadge");
-      if (!container) return;
-
-      if (countBadge) countBadge.textContent = String(allInquiries.length);
-
-      const filtered = activeStatusFilter === "all"
-        ? allInquiries
-        : allInquiries.filter((item) => (item.status || "new") === activeStatusFilter);
-
-      if (filtered.length === 0) {
-        container.innerHTML = `
-          <div class="rounded-card border border-line bg-sand/30 p-8 text-center">
-            <p class="font-serif text-lg text-ink">No messages in this view yet</p>
-            <p class="text-xs text-muted mt-1">Submissions sent through the website form will appear here automatically.</p>
-          </div>
-        `;
-        return;
-      }
-
-      container.innerHTML = filtered.map((item) => {
-        const status = item.status || "new";
-        const dateLabel = item.createdAtMs
-          ? new Date(item.createdAtMs).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })
-          : "Just now";
-        const statusPillClass =
-          status === "replied"
-            ? "bg-sagetint text-sage border-sage/30"
-            : status === "archived"
-            ? "bg-sand text-muted border-line"
-            : "bg-clay/10 text-clay border-clay/30";
-        const replySubject = encodeURIComponent(`Re: Your alleb inquiry (${item.service || "Virtual Assistant"})`);
-
-        return `
-          <article class="rounded-card border border-line bg-paper p-4 sm:p-5 space-y-3">
-            <div class="flex flex-wrap items-start justify-between gap-2">
-              <div>
-                <div class="flex flex-wrap items-center gap-2">
-                  <h5 class="font-medium text-sm text-ink">${escapeHtml(item.name || "Unnamed")}</h5>
-                  <span class="px-2 py-0.5 rounded-full border text-[11px] font-medium capitalize ${statusPillClass}">${escapeHtml(status)}</span>
-                  <span class="font-mono text-[11px] text-muted">${escapeHtml(item.refId || "")}</span>
-                </div>
-                <p class="text-xs text-muted mt-0.5">
-                  ${escapeHtml(item.email || "")}${item.business ? ` · ${escapeHtml(item.business)}` : ""} · ${dateLabel}
-                </p>
-              </div>
-              <span class="px-2.5 py-1 rounded-full bg-sand/70 border border-line text-[11px] text-ink">
-                ${escapeHtml(item.service || "General")} · ${escapeHtml(item.followup || "Email")}
-              </span>
-            </div>
-
-            <p class="text-xs sm:text-sm text-ink bg-sand/30 border border-line rounded-lg p-3 leading-relaxed whitespace-pre-line">${escapeHtml(item.message || "")}</p>
-
-            <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs">
-              <a href="mailto:${encodeURIComponent(item.email || "")}?subject=${replySubject}" class="inline-flex items-center gap-1 font-medium text-sage hover:underline">
-                <span>Reply via Email &nearr;</span>
-              </a>
-              <div class="flex flex-wrap items-center gap-2">
-                ${status !== "replied" ? `<button type="button" data-action="status" data-id="${escapeHtml(item.id)}" data-next-status="replied" class="px-2.5 py-1 rounded-full border border-line hover:border-ink text-ink transition-colors">Mark Replied</button>` : ""}
-                ${status !== "archived" ? `<button type="button" data-action="status" data-id="${escapeHtml(item.id)}" data-next-status="archived" class="px-2.5 py-1 rounded-full border border-line hover:border-ink text-muted hover:text-ink transition-colors">Archive</button>` : ""}
-                <button type="button" data-action="delete" data-id="${escapeHtml(item.id)}" class="px-2.5 py-1 rounded-full text-clay hover:underline">Delete</button>
-              </div>
-            </div>
-          </article>
-        `;
-      }).join("");
-    }
-
-    function exportInquiriesToCsv() {
-      const headers = ["Reference ID", "Date", "Name", "Email", "Business", "Service", "Preferred Reply", "Status", "Message"];
-      const escapeCsv = (val) => `"${String(val || "").replace(/"/g, '""')}"`;
-      const rows = allInquiries.map((item) => [
-        item.refId || "",
-        item.createdAtMs ? new Date(item.createdAtMs).toISOString() : "",
-        item.name || "",
-        item.email || "",
-        item.business || "",
-        item.service || "",
-        item.followup || "",
-        item.status || "new",
-        item.message || ""
-      ].map(escapeCsv).join(","));
-
-      const csvContent = [headers.join(","), ...rows].join("\n");
-      const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = `alleb-inquiries-${new Date().toISOString().slice(0, 10)}.csv`;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(url);
-    }
-
-    // =========================================================================
-    // 4. UI INTERACTIONS & DOM INITIALIZATION
-    // =========================================================================
-    document.addEventListener("DOMContentLoaded", () => {
-      initFirebaseBackend();
-
-      // Mobile Navigation Drawer
-      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
-      const mobileNav = document.getElementById("mobileNav");
-      const menuIconOpen = document.getElementById("menuIconOpen");
-      const menuIconClose = document.getElementById("menuIconClose");
-
-      if (mobileMenuBtn && mobileNav) {
-        mobileMenuBtn.addEventListener("click", () => {
-          const isHidden = mobileNav.classList.toggle("hidden");
-          mobileMenuBtn.setAttribute("aria-expanded", String(!isHidden));
-          menuIconOpen.classList.toggle("hidden", !isHidden);
-          menuIconClose.classList.toggle("hidden", isHidden);
-        });
-
-        document.querySelectorAll(".mobile-nav-link").forEach((link) => {
-          link.addEventListener("click", () => {
-            mobileNav.classList.add("hidden");
-            mobileMenuBtn.setAttribute("aria-expanded", "false");
-            menuIconOpen.classList.remove("hidden");
-            menuIconClose.classList.add("hidden");
-          });
-        });
-      }
-
-      // Template Showcase Tabs
-      const specimenTabs = document.querySelectorAll(".specimen-tab");
-      const specimenPanels = document.querySelectorAll(".specimen-panel");
-      specimenTabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
-          const targetId = tab.getAttribute("aria-controls");
-          specimenTabs.forEach((t) => {
-            t.setAttribute("aria-selected", "false");
-            t.classList.remove("bg-ink", "text-paper");
-            t.classList.add("text-muted");
-          });
-          tab.setAttribute("aria-selected", "true");
-          tab.classList.add("bg-ink", "text-paper");
-          tab.classList.remove("text-muted");
-
-          specimenPanels.forEach((panel) => {
-            panel.classList.toggle("hidden", panel.id !== targetId);
-          });
-        });
-      });
-
-      // Content Plan Table & Modal Inspection
-      const contentPlanBody = document.getElementById("contentPlanBody");
-      const modal = document.getElementById("specimenModal");
-      const closeModalBtn = document.getElementById("closeModalBtn");
-      const modalDoneBtn = document.getElementById("modalDoneBtn");
-
-      function openSpecimenModal(row) {
-        document.getElementById("modalPillarBadge").textContent = row.pillar;
-        document.getElementById("modalTitle").textContent = row.format;
-        document.getElementById("modalSlot").textContent = row.day;
-        document.getElementById("modalFormat").textContent = `${row.format} · Meta Business Suite`;
-        document.getElementById("modalCaption").textContent = row.caption;
-        document.getElementById("modalObjective").textContent = row.objective;
-        modal.classList.remove("hidden");
-      }
-
-      function closeModal() {
-        modal.classList.add("hidden");
-      }
-
-      if (closeModalBtn) closeModalBtn.addEventListener("click", closeModal);
-      if (modalDoneBtn) modalDoneBtn.addEventListener("click", closeModal);
-      if (modal) {
-        modal.addEventListener("click", (e) => {
-          if (e.target === modal) closeModal();
-        });
-      }
-
-      function renderContentPlanTable(filterPillar = "all") {
-        if (!contentPlanBody) return;
-        const rows = filterPillar === "all"
-          ? contentPlanRows
-          : contentPlanRows.filter((r) => r.pillar === filterPillar);
-
-        contentPlanBody.innerHTML = rows.map((row, index) => {
-          const statusStyle =
-            row.status === "Scheduled" || row.status === "Published"
-              ? "bg-sagetint text-sage border-sage/30"
-              : "bg-sand text-ink border-line";
-
-          return `
-            <tr data-row-index="${index}" class="cursor-pointer hover:bg-sand/40 transition-colors">
-              <td class="py-3.5 pr-4 font-medium text-ink whitespace-nowrap">${escapeHtml(row.day)}</td>
-              <td class="py-3.5 px-4 text-muted whitespace-nowrap">${escapeHtml(row.pillar)}</td>
-              <td class="py-3.5 px-4 text-ink whitespace-nowrap">${escapeHtml(row.format)}</td>
-              <td class="py-3.5 px-4 text-muted">${escapeHtml(row.hook)}</td>
-              <td class="py-3.5 pl-4 text-right whitespace-nowrap">
-                <span class="inline-block px-2.5 py-0.5 rounded-full border text-xs font-medium ${statusStyle}">
-                  ${escapeHtml(row.status)}
-                </span>
-              </td>
-            </tr>
-          `;
-        }).join("");
-
-        contentPlanBody.querySelectorAll("tr").forEach((tr) => {
-          tr.addEventListener("click", () => {
-            const row = rows[Number(tr.dataset.rowIndex)];
-            if (row) openSpecimenModal(row);
-          });
-        });
-      }
-
-      renderContentPlanTable("all");
-
-      // Topic Filter Buttons
-      document.querySelectorAll(".pillar-filter").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".pillar-filter").forEach((b) => {
-            b.classList.remove("bg-sagetint", "text-ink", "font-medium");
-            b.classList.add("text-muted");
-          });
-          btn.classList.add("bg-sagetint", "text-ink", "font-medium");
-          btn.classList.remove("text-muted");
-          renderContentPlanTable(btn.dataset.pillar);
-        });
-      });
-
-      // Sample Monthly Report Drawer Toggle
-      const toggleReportBtn = document.getElementById("toggleReportBtn");
-      const sampleReportDrawer = document.getElementById("sampleReportDrawer");
-      if (toggleReportBtn && sampleReportDrawer) {
-        toggleReportBtn.addEventListener("click", () => {
-          const isHidden = sampleReportDrawer.classList.toggle("hidden");
-          toggleReportBtn.setAttribute("aria-expanded", String(!isHidden));
-          toggleReportBtn.textContent = isHidden ? "See Sample Monthly Report" : "Hide Sample Monthly Report";
-        });
-      }
-
-      // Copy CSV Header Structure
-      const copyTemplateBtn = document.getElementById("copyTemplateBtn");
-      const copyTemplateLabel = document.getElementById("copyTemplateLabel");
-      copyTemplateBtn.addEventListener("click", () => {
-        const csvHeaders = "Date,Time,Post Topic,Format,Caption Idea,Design Link,Status,Monthly Note";
-        copyTextToClipboard(csvHeaders, () => {
-          copyTemplateLabel.textContent = "Copied!";
-          setTimeout(() => {
-            copyTemplateLabel.textContent = "Copy Spreadsheet Column Headers";
-          }, 2200);
-        });
-      });
-
-      // Service Pill Selection in Public Inquiry Form
-      const servicePills = document.querySelectorAll(".service-pill");
-      const selectedServiceInput = document.getElementById("selectedServiceInput");
-      servicePills.forEach((pill) => {
-        pill.addEventListener("click", () => {
-          const serviceVal = pill.dataset.service;
-          selectedServiceInput.value = serviceVal;
-          servicePills.forEach((p) => {
-            p.classList.remove("border-ink", "bg-sagetint", "text-ink", "font-medium");
-            p.classList.add("border-line", "bg-paper", "text-muted");
-            p.textContent = `+ ${p.dataset.service}`;
-          });
-          pill.classList.add("border-ink", "bg-sagetint", "text-ink", "font-medium");
-          pill.classList.remove("border-line", "bg-paper", "text-muted");
-          pill.textContent = `\u2713 ${serviceVal}`;
-          syncLiveMailtoLink();
-        });
-      });
-
-      // Sync Mailto Link dynamically as user types
-      const senderNameInput = document.getElementById("senderName");
-      const senderEmailInput = document.getElementById("senderEmail");
-      const businessNameInput = document.getElementById("businessName");
-      const preferredFollowupSelect = document.getElementById("preferredFollowup");
-      const draftMessageTextarea = document.getElementById("draftMessage");
-      const sendEmailLink = document.getElementById("sendEmailLink");
-
-      function getCurrentFormPayload() {
-        return {
-          name: senderNameInput.value.trim(),
-          email: senderEmailInput.value.trim(),
-          business: businessNameInput.value.trim(),
-          service: selectedServiceInput.value,
-          followup: preferredFollowupSelect.value,
-          message: draftMessageTextarea.value.trim()
-        };
-      }
-
-      function syncLiveMailtoLink() {
-        sendEmailLink.href = buildMailtoUrl(getCurrentFormPayload());
-      }
-
-      [senderNameInput, senderEmailInput, businessNameInput, preferredFollowupSelect, draftMessageTextarea].forEach((el) => {
-        el.addEventListener("input", syncLiveMailtoLink);
-      });
-
-      // Helpful prompt button
-      document.getElementById("fillSamplePromptBtn").addEventListener("click", () => {
-        const svc = selectedServiceInput.value;
-        draftMessageTextarea.value = `Hi Balqist, I would love weekly help with ${svc.toLowerCase()}. Right now, I want to get a simple weekly schedule in place and keep my monthly updates organized.`;
-        syncLiveMailtoLink();
-      });
-
-      // Live Inquiry Form Submission -> Firestore + Optional External Forwarding
-      const inquiryForm = document.getElementById("inquiryForm");
-      const formErrorBanner = document.getElementById("formErrorBanner");
-      const submitInquiryBtn = document.getElementById("submitInquiryBtn");
-      const submitBtnText = document.getElementById("submitBtnText");
-      const submissionConfirmation = document.getElementById("submissionConfirmation");
-
-      inquiryForm.addEventListener("submit", async (e) => {
-        e.preventDefault();
-        formErrorBanner.classList.add("hidden");
-
-        const payload = getCurrentFormPayload();
-        if (!payload.name || !payload.email || !payload.message) {
-          formErrorBanner.textContent = "Please fill in your name, email address, and a short message before sending.";
-          formErrorBanner.classList.remove("hidden");
-          return;
-        }
-
-        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!emailPattern.test(payload.email)) {
-          formErrorBanner.textContent = "Please enter a valid email address so I can reply to you.";
-          formErrorBanner.classList.remove("hidden");
-          return;
-        }
-
-        if (!db || !currentUser) {
-          const mailtoUrl = buildMailtoUrl(payload);
-          document.getElementById("sendEmailLink").href = mailtoUrl;
-          formErrorBanner.textContent = "Your email app will open with this message. Please review it and press Send there. If it does not open, use “Open in Email App” below.";
-          formErrorBanner.classList.remove("hidden");
-          window.location.href = mailtoUrl;
-          return;
-        }
-
-        submitInquiryBtn.disabled = true;
-        submitBtnText.textContent = "Sending...";
-
-        const refId = `ALL-${Math.random().toString(36).substring(2, 6).toUpperCase()}`;
-
-        try {
-          if (db && currentUser) {
-            await addDoc(getInquiriesCollection(), {
-              ...payload,
-              refId,
-              status: "new",
-              createdAtMs: Date.now(),
-              createdAt: serverTimestamp()
-            });
-          }
-
-          // Optional automatic POST forwarding to Google Apps Script or Google Forms
-          await forwardSubmissionToExternal({ ...payload, refId });
-
-          // Show immediate confirmation card with reference ID & pre-filled mailto button
-          document.getElementById("confirmationRefId").textContent = refId;
-          document.getElementById("confirmMailtoBtn").href = buildMailtoUrl(payload);
-          inquiryForm.classList.add("hidden");
-          submissionConfirmation.classList.remove("hidden");
-        } catch (err) {
-          console.error("Inquiry submission error:", err);
-          formErrorBanner.textContent = "Could not connect to the inbox right now—please click “Open in Email App” to send your message directly.";
-          formErrorBanner.classList.remove("hidden");
-        } finally {
-          submitInquiryBtn.disabled = false;
-          submitBtnText.textContent = "Send Message";
-        }
-      });
-
-      document.getElementById("sendAnotherInquiryBtn").addEventListener("click", () => {
-        inquiryForm.reset();
-        selectedServiceInput.value = "Social Media & Content";
-        submissionConfirmation.classList.add("hidden");
-        inquiryForm.classList.remove("hidden");
-        syncLiveMailtoLink();
-      });
-
-      // =========================================================================
-      // 6. OWNER INBOX MODAL CONTROLS
-      // =========================================================================
-      const ownerInboxModal = document.getElementById("ownerInboxModal");
-      document.getElementById("openOwnerInboxBtn").addEventListener("click", () => {
-        ownerInboxModal.classList.remove("hidden");
-        if (currentUser && currentUser.email && currentUser.email.toLowerCase() === OWNER_EMAIL) {
-          unlockOwnerWorkspace(`Signed in as ${currentUser.email}`);
-        }
-      });
-
-      document.getElementById("closeOwnerInboxBtn").addEventListener("click", () => {
-        ownerInboxModal.classList.add("hidden");
-      });
-
-      ownerInboxModal.addEventListener("click", (e) => {
-        if (e.target === ownerInboxModal) ownerInboxModal.classList.add("hidden");
-      });
-
-      // Google Sign-In for Owner
-      document.getElementById("ownerGoogleSignInBtn").addEventListener("click", async () => {
-        const authError = document.getElementById("ownerAuthError");
-        authError.classList.add("hidden");
-        if (!auth) {
-          unlockOwnerWorkspace("Owner Preview Mode");
-          return;
-        }
-        try {
-          const provider = new GoogleAuthProvider();
-          provider.setCustomParameters({ login_hint: OWNER_EMAIL });
-          const result = await signInWithPopup(auth, provider);
-          const signedEmail = result.user?.email || "";
-          if (signedEmail.toLowerCase() === OWNER_EMAIL) {
-            unlockOwnerWorkspace(`Verified: ${signedEmail}`);
-          } else {
-            authError.textContent = `Signed in as ${signedEmail}. Only ${OWNER_EMAIL} is the verified owner, or use Preview Mode below.`;
-            authError.classList.remove("hidden");
-          }
-        } catch (err) {
-          console.warn("Google Sign-In popup note:", err);
-          authError.textContent = "Google Sign-In popup was blocked or unavailable in this preview iframe. You can use Owner Preview Mode below.";
-          authError.classList.remove("hidden");
-        }
-      });
-
-      document.getElementById("ownerPreviewUnlockBtn").addEventListener("click", () => {
-        unlockOwnerWorkspace("Owner Preview Mode");
-      });
-
-      document.getElementById("ownerSignOutBtn").addEventListener("click", async () => {
-        lockOwnerWorkspace();
-        if (auth && currentUser && !currentUser.isAnonymous) {
-          try {
-            await signOut(auth);
-            await signInAnonymously(auth);
-          } catch (err) {
-            console.warn("Sign out fallback:", err);
-          }
-        }
-      });
-
-      // Owner Workspace Sub-tabs
-      const ownerTabInquiries = document.getElementById("ownerTabInquiries");
-      const ownerTabForwarding = document.getElementById("ownerTabForwarding");
-      const ownerPanelInquiries = document.getElementById("ownerPanelInquiries");
-      const ownerPanelForwarding = document.getElementById("ownerPanelForwarding");
-
-      ownerTabInquiries.addEventListener("click", () => {
-        ownerTabInquiries.classList.add("bg-ink", "text-paper", "font-medium");
-        ownerTabInquiries.classList.remove("text-muted");
-        ownerTabForwarding.classList.remove("bg-ink", "text-paper", "font-medium");
-        ownerTabForwarding.classList.add("text-muted");
-        ownerPanelInquiries.classList.remove("hidden");
-        ownerPanelForwarding.classList.add("hidden");
-      });
-
-      ownerTabForwarding.addEventListener("click", () => {
-        ownerTabForwarding.classList.add("bg-ink", "text-paper", "font-medium");
-        ownerTabForwarding.classList.remove("text-muted");
-        ownerTabInquiries.classList.remove("bg-ink", "text-paper", "font-medium");
-        ownerTabInquiries.classList.add("text-muted");
-        ownerPanelForwarding.classList.remove("hidden");
-        ownerPanelInquiries.classList.add("hidden");
-      });
-
-      // Status Filters inside Owner Inbox
-      document.querySelectorAll(".status-filter-btn").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".status-filter-btn").forEach((b) => {
-            b.classList.remove("bg-sagetint", "text-ink", "font-medium");
-            b.classList.add("text-muted");
-          });
-          btn.classList.add("bg-sagetint", "text-ink", "font-medium");
-          btn.classList.remove("text-muted");
-          activeStatusFilter = btn.dataset.statusFilter;
-          renderOwnerInquiries();
-        });
-      });
-
-      // Inquiry Status Update & Delete Delegation
-      document.getElementById("inquiriesListContainer").addEventListener("click", async (e) => {
-        const btn = e.target.closest("button[data-action]");
-        if (!btn || !db || !currentUser) return;
-
-        const action = btn.dataset.action;
-        const id = btn.dataset.id;
-        try {
-          if (action === "status") {
-            await updateDoc(getInquiryDocRef(id), { status: btn.dataset.nextStatus });
-          } else if (action === "delete") {
-            await deleteDoc(getInquiryDocRef(id));
-          }
-        } catch (err) {
-          console.error("Failed to update inquiry:", err);
-        }
-      });
-
-      // Export Inquiries CSV
-      document.getElementById("exportCsvBtn").addEventListener("click", exportInquiriesToCsv);
-
-      // Forwarding Connector Mode Switching & Save
-      document.querySelectorAll('input[name="connectorMode"]').forEach((radio) => {
-        radio.addEventListener("change", (e) => {
-          toggleConnectorFieldVisibility(e.target.value);
-        });
-      });
-
-      document.getElementById("copyAppsScriptBtn").addEventListener("click", () => {
-        const scriptText = document.getElementById("appsScriptSnippet").textContent;
-        const btn = document.getElementById("copyAppsScriptBtn");
-        copyTextToClipboard(scriptText, () => {
-          btn.textContent = "Copied!";
-          setTimeout(() => {
-            btn.textContent = "Copy Script";
-          }, 2200);
-        });
-      });
-
-      document.getElementById("forwardingConfigForm").addEventListener("submit", async (e) => {
-        e.preventDefault();
-        const statusEl = document.getElementById("forwardingSaveStatus");
-        const selectedMode = document.querySelector('input[name="connectorMode"]:checked')?.value || "none";
-
-        const updatedConfig = {
-          connectorMode: selectedMode,
-          webhookEndpointUrl: document.getElementById("webhookEndpointUrl").value.trim(),
-          googleFormActionUrl: document.getElementById("googleFormActionUrl").value.trim(),
-          entryNameId: document.getElementById("entryNameId").value.trim(),
-          entryEmailId: document.getElementById("entryEmailId").value.trim(),
-          entryBusinessId: document.getElementById("entryBusinessId").value.trim(),
-          entryServiceId: document.getElementById("entryServiceId").value.trim(),
-          entryFollowupId: document.getElementById("entryFollowupId").value.trim(),
-          entryMessageId: document.getElementById("entryMessageId").value.trim()
-        };
-
-        forwardingConfig = updatedConfig;
-
-        if (db && currentUser) {
-          try {
-            await setDoc(getForwardingConfigDocRef(), updatedConfig, { merge: true });
-            statusEl.textContent = "Settings saved to cloud.";
-          } catch (err) {
-            console.error("Failed to save forwarding settings:", err);
-            statusEl.textContent = "Saved for current session.";
-          }
-        } else {
-          statusEl.textContent = "Saved for current session.";
-        }
-
-        setTimeout(() => {
-          statusEl.textContent = "";
-        }, 3000);
-      });
-
-      // Escape key closes either modal
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") {
-          if (!modal.classList.contains("hidden")) closeModal();
-          if (!ownerInboxModal.classList.contains("hidden")) ownerInboxModal.classList.add("hidden");
-        }
-      });
-    });
-  </script>
+  <script src="./site.js" defer></script>
 </body>
 </html>
 
