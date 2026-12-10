@@ -8,7 +8,7 @@
   <meta name="keywords" content="Virtual Assistant, Social Media Virtual Assistant, Content Calendar Template, Small Business Support, Meta Business Suite, Monthly Reports, Freelance Designer, Balqist Naurah Salsabilah, alleb" />
   <meta name="author" content="Balqist Naurah Salsabilah" />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://alleb.va/" />
+  <link rel="canonical" href="https://allebsign-spec.github.io/allebsignva/" />
 
   <!-- Open Graph / Social Sharing Metadata -->
   <meta property="og:type" content="website" />
@@ -794,7 +794,7 @@
               </h2>
             </div>
             <p class="text-sm sm:text-base text-muted leading-relaxed">
-              No pressure to jump on a sales call right away. Send a quick note below—your message goes straight to my inbox, and I will reply within one business day.
+              No pressure to jump on a sales call right away. Prepare a quick note below and send it from your email app. I will reply within one business day.
             </p>
 
             <div class="rounded-card border border-line bg-sand/45 p-5 space-y-3 text-sm">
@@ -822,7 +822,7 @@
                 <span>Inbox Ready</span>
               </span>
             </div>
-            <p class="text-xs text-muted mb-6">Your message saves directly to my inbox and can also open in your email app.</p>
+            <p class="text-xs text-muted mb-6">Fill out the form to prepare an email. Your email app will open so you can review and send it.</p>
 
             <form id="inquiryForm" class="space-y-5" novalidate>
               <!-- Service Needed Selector -->
@@ -1270,7 +1270,9 @@
 
     async function initFirebaseBackend() {
       if (!firebaseConfig) {
-        updateBackendBadge("Offline Preview", false);
+        updateBackendBadge("Email App Ready", false);
+        document.getElementById("submitBtnText").textContent = "Open Email Draft";
+        document.getElementById("openOwnerInboxBtn").classList.add("hidden");
         return;
       }
 
@@ -1862,6 +1864,15 @@
           return;
         }
 
+        if (!db || !currentUser) {
+          const mailtoUrl = buildMailtoUrl(payload);
+          document.getElementById("sendEmailLink").href = mailtoUrl;
+          formErrorBanner.textContent = "Your email app will open with this message. Please review it and press Send there. If it does not open, use “Open in Email App” below.";
+          formErrorBanner.classList.remove("hidden");
+          window.location.href = mailtoUrl;
+          return;
+        }
+
         submitInquiryBtn.disabled = true;
         submitBtnText.textContent = "Sending...";
 
@@ -2089,3 +2100,4 @@
   </script>
 </body>
 </html>
+
